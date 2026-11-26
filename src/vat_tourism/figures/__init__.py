@@ -32,4 +32,4 @@ def run():
     for fn in report.ALL + appendix.ALL: fn()
     assert set(CAPTIONS) == {fn.__name__ for fn in report.ALL + appendix.ALL}, "every figure needs a caption"
     write_captions()
-    print(f"  {len(CAPTIONS)} figures written to output/figures (SVG, PNG, data/*.csv, captions.md)")
+    print(f"  {len(CAPTIONS)} figures written to output/figures (SVG) with captions.md")

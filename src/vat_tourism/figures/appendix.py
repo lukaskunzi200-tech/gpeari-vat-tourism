@@ -17,7 +17,7 @@ def figA1_c_efficiency_levels():
         ax.text(y, 100 * f.c_efficiency_adj[y] - 1.0, f"{100 * f.c_efficiency_adj[y]:.1f}", ha="center", va="top", fontsize=8, color=DARK)
     ax.set_xticks(yrs); ax.set_ylim(42, 60); ax.set_ylabel("C-efficiency (%)"); grid(ax); ax.legend(frameon=False, fontsize=8.5, loc="upper left")
     ax.set_title("C-efficiency with and without the tourism adjustment, Portugal", loc="left")
-    save(fig, "figA1_c_efficiency_levels", f[["c_efficiency", "c_efficiency_adj", "n"]])
+    save(fig, "figA1_c_efficiency_levels")
 
 
 def figA2_consumption_definition():
@@ -33,7 +33,7 @@ def figA2_consumption_definition():
     ax.invert_yaxis(); ax.set_xlim(-9, 17); grid(ax, "x")
     ax.set_xlabel("Contribution to the change in VAT/GDP 2015–2024 (log points)"); ax.legend(frameon=False, loc="lower right", fontsize=8)
     ax.set_title("Robustness of the decomposition to the consumption definition, Portugal", loc="left")
-    save(fig, "figA2_consumption_definition", rob)
+    save(fig, "figA2_consumption_definition")
 
 
 def figA3_deflators():
@@ -50,7 +50,7 @@ def figA3_deflators():
         ax.plot(ix.index, ix[name], ls=ls, marker=m, color=col, lw=1.5, ms=4, label=name)
     ax.axhline(100, color=".65", lw=.6); ax.set_xticks(ix.index); ax.set_ylabel("Index (2015 = 100)"); grid(ax)
     ax.set_title("Consumption prices relative to the GDP deflator, Portugal", loc="left"); ax.legend(frameon=False, ncol=2, loc="upper left", fontsize=8.5)
-    save(fig, "figA3_deflators", ix)
+    save(fig, "figA3_deflators")
 
 
 ALL = [figA1_c_efficiency_levels, figA2_consumption_definition, figA3_deflators]

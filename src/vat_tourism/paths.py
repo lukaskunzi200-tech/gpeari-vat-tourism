@@ -7,8 +7,7 @@ CONFIG = ROOT / "config"
 RAW = ROOT / "data" / "raw" / "eurostat"     # archived API responses + MANIFEST.json, never edited by hand
 PROCESSED = ROOT / "data" / "processed"      # generated panel
 TABLES = ROOT / "output" / "tables"          # result tables
-FIGURES = ROOT / "output" / "figures"        # SVG + PNG, captions.md
-FIGURE_DATA = FIGURES / "data"               # the numbers behind every figure (CSV)
+FIGURES = ROOT / "output" / "figures"        # SVG figures + captions.md
 DOCS = ROOT / "docs"                         # generated list of Eurostat series (Table A1)
 REFERENCE = ROOT / "reference"               # key results of the report, compared by checks.py
 
@@ -17,5 +16,5 @@ import settings  # noqa: E402,F401
 
 
 def ensure():
-    for p in [RAW, PROCESSED, TABLES, FIGURES, FIGURE_DATA, DOCS]:
+    for p in [RAW, PROCESSED, TABLES, FIGURES, DOCS]:
         p.mkdir(parents=True, exist_ok=True)

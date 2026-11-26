@@ -18,7 +18,7 @@ def fig01_vat_revenue():
     ax[0].plot(pt.index, pt.vat / 1000, color=DARK, marker="o", lw=1.6); ax[0].set_title("(a) VAT revenue, EUR billion", loc="left")
     ax[1].plot(f.index, 100 * f.vat_gdp, color=DARK, marker="o", lw=1.6); ax[1].set_title("(b) VAT revenue, % of GDP", loc="left")
     for a in ax: a.set_xticks([2015, 2017, 2019, 2021, 2023, 2024]); grid(a)
-    save(fig, "fig01_vat_revenue", pt[["vat", "gdp_nominal"]].assign(vat_gdp=f.vat_gdp))
+    save(fig, "fig01_vat_revenue")
 
 
 def fig02_tourism_flows():
@@ -37,7 +37,7 @@ def fig02_tourism_flows():
     for y in [2019, 2020, 2024]: ax[1].text(y, 100 * f.n[y] + .5, f"{100 * f.n[y]:.1f}%", ha="center", fontsize=8)
     ax[1].set_ylim(0, 12.5); ax[1].set_title("(b) Net tourism n, % of resident consumption net of VAT", loc="left")
     ax[1].set_xticks(TICKS); grid(ax[1]); ax[1].legend(frameon=False, fontsize=7.5, loc="lower right")
-    save(fig, "fig02_tourism_flows", pt[["travel_credit", "travel_debit"]].join(f[["n"]]).join(br.net_travel_na))
+    save(fig, "fig02_tourism_flows")
 
 
 def _annual(stem, data, keys, title):
@@ -47,7 +47,7 @@ def _annual(stem, data, keys, title):
     ax.scatter(x, data.observed, **OBSERVED)
     ax.axhline(0, color="black", lw=.8); ax.set_xticks(x, data.index); ax.set_ylabel("Annual contribution (log points)"); grid(ax)
     ax.set_title(title, loc="left", pad=22); mark_events(ax, x, data.index); legend_below(ax)
-    save(fig, stem, data)
+    save(fig, stem)
 
 
 def fig03_keen_annual():
@@ -73,7 +73,7 @@ def fig05_periods():
     ax.axvline(x[-1] - .8, color=".6", lw=.6, ls=":"); ax.axhline(0, color="black", lw=.8)
     ax.set_xticks(x, [i.replace("-", "–") for i in w.index]); ax.set_ylabel("Contribution (log points)"); grid(ax)
     ax.set_title("VAT/GDP before, during and after Covid: the tourism contribution, Portugal", loc="left"); legend_below(ax)
-    save(fig, "fig05_periods", w)
+    save(fig, "fig05_periods")
 
 
 def fig06_visitor_vat():
@@ -86,7 +86,7 @@ def fig06_visitor_vat():
     for y, r in v.iterrows(): ax.text(y, r.visitor_vat_high / 1000 + .08, f"{100 * r.visitor_vat_central_share:.0f}%", ha="center", fontsize=8, color=".25")
     ax.set_xticks(v.index); ax.set_ylim(0, 3.8); ax.set_ylabel("EUR billion"); grid(ax); ax.legend(frameon=False, fontsize=8, loc="upper left")
     ax.set_title("Estimated VAT paid by foreign visitors, Portugal (labels: share of VAT revenue)", loc="left")
-    save(fig, "fig06_visitor_vat", v)
+    save(fig, "fig06_visitor_vat")
 
 
 def fig07_covid_countries():
@@ -102,7 +102,7 @@ def fig07_covid_countries():
     ax.axhline(0, color="black", lw=.8); ax.set_xticks(xx, [settings.COUNTRY_NAMES[g] for g in s.index]); ax.set_ylim(-9, 2.5); grid(ax)
     ax.set_ylabel("Change 2019–2020 (log points)"); ax.legend(frameon=False, loc="lower right", fontsize=8.5)
     ax.set_title("Covid drop in C-efficiency with and without the tourism adjustment", loc="left")
-    save(fig, "fig07_covid_countries", s[["c_efficiency", "c_efficiency_adj", "tourism"]])
+    save(fig, "fig07_covid_countries")
 
 
 def fig08_cross_section():
@@ -118,7 +118,7 @@ def fig08_cross_section():
     for lab, g in zip(ax.get_yticklabels(), c.geo): lab.set_fontweight("bold" if g == "PT" else "normal")
     ax.set_xlabel("C-efficiency in 2024 (%); standard rate in brackets"); ax.legend(frameon=False, loc="lower right", fontsize=8.5)
     ax.set_title("Tourism raises measured C-efficiency most where it is largest relative to consumption", loc="left")
-    save(fig, "fig08_cross_section", c.set_index("geo"))
+    save(fig, "fig08_cross_section")
 
 
 ALL = [fig01_vat_revenue, fig02_tourism_flows, fig03_keen_annual, fig04_tourism_annual, fig05_periods,

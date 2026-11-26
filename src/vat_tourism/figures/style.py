@@ -1,5 +1,5 @@
 """Common look of all figures: black and white (grey shades + hatching), no sources inside the chart (they are in the
-captions, output/figures/captions.md), saved as SVG for the report and PNG for quick viewing."""
+captions, output/figures/captions.md), saved as SVG."""
 import numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -7,7 +7,7 @@ import pandas as pd
 from .. import paths
 from ..paths import settings
 
-plt.rcParams.update({"font.family": "STIXGeneral", "font.size": 10, "svg.fonttype": "path", "hatch.linewidth": .6,
+plt.rcParams.update({"font.family": "STIXGeneral", "font.size": 10, "svg.fonttype": "path", "svg.hashsalt": "vat-tourism", "hatch.linewidth": .6,
                      "axes.spines.top": False, "axes.spines.right": False})
 DARK, MID, LIGHT, BROWN, GREY = "#1f1f1f", "#7d7d7d", "#c4c4c4", "#4f4f4f", "#9a9a9a"
 TOUR = "#e6e6e6"                     # net tourism: very light grey with black hatching
@@ -59,9 +59,7 @@ def legend_below(ax):
     ax.legend(frameon=False, ncol=2, loc="upper center", bbox_to_anchor=(.5, -.09), fontsize=9)
 
 
-def save(fig, stem, data):
-    """Write output/figures/<stem>.svg and .png and the numbers behind the figure to output/figures/data/<stem>.csv."""
-    fig.savefig(paths.FIGURES / f"{stem}.svg", bbox_inches="tight", facecolor="white")
-    fig.savefig(paths.FIGURES / f"{stem}.png", dpi=300, bbox_inches="tight", facecolor="white")
+def save(fig, stem):
+    """Write output/figures/<stem>.svg."""
+    fig.savefig(paths.FIGURES / f"{stem}.svg", bbox_inches="tight", facecolor="white", metadata={"Date": None})   # no timestamp: same figure, same file
     plt.close(fig)
-    data.to_csv(paths.FIGURE_DATA / f"{stem}.csv")
