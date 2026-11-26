@@ -13,7 +13,7 @@ One command reproduces every number, table and figure of the report from archive
 Keen (2013) writes VAT revenue relative to GDP as a product of factors. With VAT-exclusive consumption, real volumes and
 deflators (report Sections 3.1 and 4.1):
 
-$$\frac{V}{Y}=\tau_s\,E^C\,\frac{C^*}{Y^*}\,\frac{P}{P_Y},\qquad E^C=\frac{V}{\tau_s\,(C-V)}$$
+$$\frac{V}{Y}=\tau_s\,E^C\,\frac{C^{\ast}}{Y^{\ast}}\,\frac{P}{P_Y},\qquad E^C=\frac{V}{\tau_s\,(C-V)}$$
 
 National-accounts consumption $C$ follows the national concept: it includes residents' spending abroad (travel debit $D$)
 and excludes visitors' spending in Portugal (travel credit $X$), while VAT revenue $V$ includes the VAT that visitors pay.
@@ -24,7 +24,7 @@ $$E^T=\frac{V}{\tau_s\,(C-V+N)},\qquad E^C=E^T\,(1+n),\qquad n=\frac{N}{C-V}$$
 
 Taking log changes gives five contributions that add up exactly to the change in VAT/GDP:
 
-$$\widehat{V/Y}=\hat\tau_s+\widehat{E^T}+\widehat{(1+n)}+\widehat{C^*/Y^*}+\widehat{P/P_Y}$$
+$$\widehat{V/Y}=\hat\tau_s+\widehat{E^T}+\widehat{(1+n)}+\widehat{C^{\ast}/Y^{\ast}}+\widehat{P/P_Y}$$
 
 $C$ is total final consumption expenditure (P3: households, NPISH and government). Household and NPISH consumption
 (P31_S14_S15) is used as a robustness check (Figure A2).
