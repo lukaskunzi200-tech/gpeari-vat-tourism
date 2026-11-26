@@ -1,0 +1,13 @@
+country,year_from,year_to,rate,note,source
+PT,2015,2024,0.23,"Mainland standard rate; Madeira and the Azores apply lower rates",Código do IVA (art. 18); European Commission VAT rates (TEDB)
+ES,2015,2024,0.21,Standard rate,European Commission VAT rates (TEDB)
+FR,2015,2024,0.20,Standard rate,European Commission VAT rates (TEDB)
+IT,2015,2024,0.22,Standard rate,European Commission VAT rates (TEDB)
+DE,2015,2019,0.19,Standard rate,European Commission VAT rates (TEDB)
+DE,2020,2020,0.175,"Simple average: 19% January-June, 16% July-December 2020 (approximation)",Bundesregierung: FAQ temporary VAT reduction 2020
+DE,2021,2024,0.19,Standard rate,European Commission VAT rates (TEDB)
+EL,2017,2024,0.24,"Standard rate (24% from 1 June 2016; the cross-section uses 2019 and 2024 only)",European Commission VAT rates (TEDB)
+HR,2015,2024,0.25,Standard rate,European Commission VAT rates (TEDB)
+CY,2015,2024,0.19,Standard rate,European Commission VAT rates (TEDB)
+MT,2015,2024,0.18,Standard rate,European Commission VAT rates (TEDB)
+AT,2015,2024,0.20,Standard rate,European Commission VAT rates (TEDB)

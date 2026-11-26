@@ -1,0 +1,95 @@
+check,max_abs_error,passed
+"Keen identity V/Y = tau E (C*/Y*) (P/P_Y), all years",1.3877787807814457e-17,True
+Keen annual contributions sum to observed change,4.1744385725905886e-14,True
+Keen 2015-2024 contributions sum to observed change,1.3322676295501878e-14,True
+"Tourism split E = E_T (1 + n), all years",1.1102230246251565e-16,True
+Five-factor identity V/Y = tau E_T (1+n) (C*/Y*) (P/P_Y),1.3877787807814457e-17,True
+Tourism table keeps Keen's C-efficiency unchanged,0.0,True
+Tourism contributions sum (tourism_pt_annual.csv),4.1744385725905886e-14,True
+Tourism contributions sum (tourism_pt_periods.csv),3.9968028886505635e-14,True
+Tourism contributions sum (tourism_countries_periods.csv),4.3520742565306136e-14,True
+Tourism contributions sum (robustness_tourism_credit_only.csv),2.7533531010703882e-14,True
+Robustness variants sum to observed change,2.842170943040401e-14,True
+Net tourism: balance of payments vs national accounts within EUR 1 bn,0.0,True
+Report value: keen_2015_2024.observed,0.0,True
+Report value: keen_2015_2024.c_efficiency,0.0,True
+Report value: keen_2015_2024.real_intensity,0.0,True
+Report value: keen_2015_2024.relative_prices,0.0,True
+Report value: periods.2015-2019.observed,0.0,True
+Report value: periods.2015-2019.c_efficiency,0.0,True
+Report value: periods.2015-2019.c_efficiency_adj,0.0,True
+Report value: periods.2015-2019.tourism,0.0,True
+Report value: periods.2015-2019.real_intensity,0.0,True
+Report value: periods.2015-2019.relative_prices,0.0,True
+Report value: periods.2019-2020.observed,0.0,True
+Report value: periods.2019-2020.c_efficiency,0.0,True
+Report value: periods.2019-2020.c_efficiency_adj,0.0,True
+Report value: periods.2019-2020.tourism,0.0,True
+Report value: periods.2019-2020.real_intensity,0.0,True
+Report value: periods.2019-2020.relative_prices,0.0,True
+Report value: periods.2020-2022.observed,0.0,True
+Report value: periods.2020-2022.c_efficiency,0.0,True
+Report value: periods.2020-2022.c_efficiency_adj,0.0,True
+Report value: periods.2020-2022.tourism,0.0,True
+Report value: periods.2020-2022.real_intensity,0.0,True
+Report value: periods.2020-2022.relative_prices,0.0,True
+Report value: periods.2022-2024.observed,0.0,True
+Report value: periods.2022-2024.c_efficiency,0.0,True
+Report value: periods.2022-2024.c_efficiency_adj,0.0,True
+Report value: periods.2022-2024.tourism,0.0,True
+Report value: periods.2022-2024.real_intensity,0.0,True
+Report value: periods.2022-2024.relative_prices,0.0,True
+Report value: periods.2015-2024.observed,0.0,True
+Report value: periods.2015-2024.c_efficiency,0.0,True
+Report value: periods.2015-2024.c_efficiency_adj,0.0,True
+Report value: periods.2015-2024.tourism,0.0,True
+Report value: periods.2015-2024.real_intensity,0.0,True
+Report value: periods.2015-2024.relative_prices,0.0,True
+Report value: pt.2015.c_efficiency,0.0,True
+Report value: pt.2015.c_efficiency_adj,0.0,True
+Report value: pt.2015.n,0.0,True
+Report value: pt.2019.c_efficiency,0.0,True
+Report value: pt.2019.c_efficiency_adj,0.0,True
+Report value: pt.2019.n,0.0,True
+Report value: pt.2020.c_efficiency,0.0,True
+Report value: pt.2020.c_efficiency_adj,0.0,True
+Report value: pt.2020.n,0.0,True
+Report value: pt.2024.c_efficiency,0.0,True
+Report value: pt.2024.c_efficiency_adj,0.0,True
+Report value: pt.2024.n,0.0,True
+Report value: annual.2021.c_efficiency_adj,0.0,True
+Report value: annual.2022.tourism,0.0,True
+Report value: visitor_vat.2015.visitor_vat_central,0.0,True
+Report value: visitor_vat.2015.visitor_vat_low,0.0,True
+Report value: visitor_vat.2015.visitor_vat_high,0.0,True
+Report value: visitor_vat.2015.visitor_vat_central_share,0.0,True
+Report value: visitor_vat.2024.visitor_vat_central,0.0,True
+Report value: visitor_vat.2024.visitor_vat_low,0.0,True
+Report value: visitor_vat.2024.visitor_vat_high,0.0,True
+Report value: visitor_vat.2024.visitor_vat_central_share,0.0,True
+Report value: covid.PT.c_efficiency,0.0,True
+Report value: covid.PT.c_efficiency_adj,0.0,True
+Report value: covid.ES.c_efficiency,0.0,True
+Report value: covid.ES.c_efficiency_adj,0.0,True
+Report value: covid.FR.c_efficiency,0.0,True
+Report value: covid.FR.c_efficiency_adj,0.0,True
+Report value: covid.IT.c_efficiency,0.0,True
+Report value: covid.IT.c_efficiency_adj,0.0,True
+Report value: covid.DE.c_efficiency,0.0,True
+Report value: covid.DE.c_efficiency_adj,0.0,True
+Report value: cross_section_2024.PT.c_efficiency,0.0,True
+Report value: cross_section_2024.PT.c_efficiency_adj,0.0,True
+Report value: cross_section_2024.PT.n,0.0,True
+Report value: cross_section_2024.HR.c_efficiency,0.0,True
+Report value: cross_section_2024.HR.c_efficiency_adj,0.0,True
+Report value: cross_section_2024.HR.n,0.0,True
+Report value: cross_section_2024.MT.c_efficiency,0.0,True
+Report value: cross_section_2024.MT.c_efficiency_adj,0.0,True
+Report value: cross_section_2024.MT.n,0.0,True
+Report value: cross_section_2024.CY.c_efficiency,0.0,True
+Report value: cross_section_2024.CY.c_efficiency_adj,0.0,True
+Report value: cross_section_2024.CY.n,0.0,True
+Report value: cross_section_2024.ES.c_efficiency,0.0,True
+Report value: cross_section_2024.ES.c_efficiency_adj,0.0,True
+Report value: cross_section_2024.ES.n,0.0,True
+Report value: na_crosscheck.max_abs_difference,0.0,True

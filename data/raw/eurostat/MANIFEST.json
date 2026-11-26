@@ -1,0 +1,90 @@
+{
+ "vat.json": {
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&lang=EN&na_item=D211&sector=S13&unit=MIO_EUR&geo=PT&geo=ES&geo=FR&geo=IT&geo=DE&geo=EL&geo=HR&geo=CY&geo=MT&geo=AT&sinceTimePeriod=2015&untilTimePeriod=2025",
+  "retrieved_utc": "2026-11-05T19:46:23+00:00",
+  "sha256": "205e213aecf7a7b4a4e1d9fbf8acdeb346ea6412708da9cd717f6ddbe9a3e18e",
+  "bytes": 4644,
+  "dataset": "gov_10a_taxag",
+  "description": "VAT revenue of general government (D211, S13)"
+ },
+ "gdp_nominal.json": {
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=B1GQ&unit=CP_MEUR&geo=PT&geo=ES&geo=FR&geo=IT&geo=DE&geo=EL&geo=HR&geo=CY&geo=MT&geo=AT&sinceTimePeriod=2015&untilTimePeriod=2025",
+  "retrieved_utc": "2026-11-05T19:46:24+00:00",
+  "sha256": "43fff1e26c143bcb8d4ca76ff6191b0d9b128cfe901fe3c68bfb3ea815894f5c",
+  "bytes": 5039,
+  "dataset": "nama_10_gdp",
+  "description": "Gross domestic product (B1GQ)"
+ },
+ "consumption_nominal.json": {
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=P3&unit=CP_MEUR&geo=PT&geo=ES&geo=FR&geo=IT&geo=DE&geo=EL&geo=HR&geo=CY&geo=MT&geo=AT&sinceTimePeriod=2015&untilTimePeriod=2025",
+  "retrieved_utc": "2026-11-05T19:46:25+00:00",
+  "sha256": "46e4a72ed9ea37cf9a7b218f8092a99b842f44a6e2b5aebe23e64465fee7a1cf",
+  "bytes": 5011,
+  "dataset": "nama_10_gdp",
+  "description": "Total final consumption expenditure (P3: households, NPISH, government)"
+ },
+ "gdp_real.json": {
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=B1GQ&unit=CLV20_MEUR&geo=PT&geo=ES&geo=FR&geo=DE&geo=IT&sinceTimePeriod=2015&untilTimePeriod=2025",
+  "retrieved_utc": "2026-11-02T13:51:06+00:00",
+  "sha256": "8d95b2a1089afcea5baaf476a1ecb003a0faf2cf5d4a5e27e93928a5cb25abaf",
+  "bytes": 4158,
+  "dataset": "nama_10_gdp",
+  "description": "Real gross domestic product (B1GQ)"
+ },
+ "consumption_real.json": {
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=P3&unit=CLV20_MEUR&geo=PT&geo=ES&geo=FR&geo=DE&geo=IT&sinceTimePeriod=2015&untilTimePeriod=2025",
+  "retrieved_utc": "2026-11-02T13:51:08+00:00",
+  "sha256": "6e83e9e2816bbd3b7e30092c734e0d42dc302c5aebe8f821fc490addcc6b4f0f",
+  "bytes": 4135,
+  "dataset": "nama_10_gdp",
+  "description": "Real total final consumption expenditure (P3)"
+ },
+ "household_nominal.json": {
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=P31_S14_S15&unit=CP_MEUR&geo=PT&geo=ES&geo=FR&geo=DE&geo=IT&sinceTimePeriod=2015&untilTimePeriod=2025",
+  "retrieved_utc": "2026-11-02T13:51:09+00:00",
+  "sha256": "987706538eb62a91d58dae01b22430c53b115ca1ecf421af2314b5e04bfa1fbd",
+  "bytes": 4151,
+  "dataset": "nama_10_gdp",
+  "description": "Final consumption expenditure of households and NPISH (P31_S14_S15)"
+ },
+ "household_real.json": {
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=P31_S14_S15&unit=CLV20_MEUR&geo=PT&sinceTimePeriod=2015&untilTimePeriod=2025",
+  "retrieved_utc": "2026-11-02T13:51:09+00:00",
+  "sha256": "b21c196d1b78270770776bb2a60cf45c9e645d1d402ced429c7bfc240d4018ba",
+  "bytes": 3378,
+  "dataset": "nama_10_gdp",
+  "description": "Real final consumption expenditure of households and NPISH (P31_S14_S15)"
+ },
+ "household_national.json": {
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&na_item=P31_S14&unit=CP_MEUR&geo=PT&geo=ES&geo=FR&geo=IT&geo=DE&geo=EL&geo=HR&geo=CY&geo=MT&geo=AT&sinceTimePeriod=2015&untilTimePeriod=2025",
+  "retrieved_utc": "2026-11-05T19:46:26+00:00",
+  "sha256": "6276911e12a8adf2817f437b8864e1f46c959cf7f6fee14e431a7544415e24e7",
+  "bytes": 5063,
+  "dataset": "nama_10_gdp",
+  "description": "Household consumption, national concept (P31_S14)"
+ },
+ "household_domestic.json": {
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_co3_p3?format=JSON&lang=EN&coicop=TOTAL&unit=CP_MEUR&geo=PT&geo=ES&geo=FR&geo=IT&geo=DE&geo=EL&geo=HR&geo=CY&geo=MT&geo=AT&sinceTimePeriod=2015&untilTimePeriod=2025",
+  "retrieved_utc": "2026-11-05T19:46:27+00:00",
+  "sha256": "68ba081fe43aa24cdb3c0ed4fc419657daa36072962f09991aa1d4c9a04b42d6",
+  "bytes": 4360,
+  "dataset": "nama_10_co3_p3",
+  "description": "Household consumption on the economic territory, domestic concept (COICOP total)"
+ },
+ "travel_credit.json": {
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_its6_det?format=JSON&lang=EN&currency=MIO_EUR&bop_item=SD&stk_flow=CRE&partner=WRL_REST&geo=PT&geo=ES&geo=FR&geo=IT&geo=DE&geo=EL&geo=HR&geo=CY&geo=MT&geo=AT&sinceTimePeriod=2015&untilTimePeriod=2025",
+  "retrieved_utc": "2026-11-05T19:46:21+00:00",
+  "sha256": "71e5bf25f2f54079efcbbcb1dae4041e0dd3f78e2218ff1cc43846715c2fb874",
+  "bytes": 5281,
+  "dataset": "bop_its6_det",
+  "description": "Balance of payments, travel (SD), credit: spending of non-residents in the country"
+ },
+ "travel_debit.json": {
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_its6_det?format=JSON&lang=EN&currency=MIO_EUR&bop_item=SD&stk_flow=DEB&partner=WRL_REST&geo=PT&geo=ES&geo=FR&geo=IT&geo=DE&geo=EL&geo=HR&geo=CY&geo=MT&geo=AT&sinceTimePeriod=2015&untilTimePeriod=2025",
+  "retrieved_utc": "2026-11-05T19:46:22+00:00",
+  "sha256": "d6e2dfb1636144bc1122949ff7653b481636c03bcb2ee38b64c6ff0ec9c89f3c",
+  "bytes": 5235,
+  "dataset": "bop_its6_det",
+  "description": "Balance of payments, travel (SD), debit: spending of residents abroad"
+ }
+}

@@ -1,0 +1,12 @@
+key,dataset,filters,geo,unit,description,used_for
+vat,gov_10a_taxag,na_item=D211&sector=S13&unit=MIO_EUR,PT;ES;FR;IT;DE;EL;HR;CY;MT;AT,EUR million,"VAT revenue of general government (D211, S13)",V in all decompositions
+gdp_nominal,nama_10_gdp,na_item=B1GQ&unit=CP_MEUR,PT;ES;FR;IT;DE;EL;HR;CY;MT;AT,"EUR million, current prices",Gross domestic product (B1GQ),Y (VAT/GDP)
+consumption_nominal,nama_10_gdp,na_item=P3&unit=CP_MEUR,PT;ES;FR;IT;DE;EL;HR;CY;MT;AT,"EUR million, current prices","Total final consumption expenditure (P3: households, NPISH, government)",C (C-efficiency)
+gdp_real,nama_10_gdp,na_item=B1GQ&unit=CLV20_MEUR,PT;ES;FR;DE;IT,"EUR million, chain-linked volumes (2020)",Real gross domestic product (B1GQ),Y* (GDP deflator)
+consumption_real,nama_10_gdp,na_item=P3&unit=CLV20_MEUR,PT;ES;FR;DE;IT,"EUR million, chain-linked volumes (2020)",Real total final consumption expenditure (P3),C* (consumption deflator)
+household_nominal,nama_10_gdp,na_item=P31_S14_S15&unit=CP_MEUR,PT;ES;FR;DE;IT,"EUR million, current prices",Final consumption expenditure of households and NPISH (P31_S14_S15),robustness check (Figure A2)
+household_real,nama_10_gdp,na_item=P31_S14_S15&unit=CLV20_MEUR,PT,"EUR million, chain-linked volumes (2020)",Real final consumption expenditure of households and NPISH (P31_S14_S15),robustness check (Figure A2)
+household_national,nama_10_gdp,na_item=P31_S14&unit=CP_MEUR,PT;ES;FR;IT;DE;EL;HR;CY;MT;AT,"EUR million, current prices","Household consumption, national concept (P31_S14)",net-tourism cross-check (Section 5)
+household_domestic,nama_10_co3_p3,coicop=TOTAL&unit=CP_MEUR,PT;ES;FR;IT;DE;EL;HR;CY;MT;AT,"EUR million, current prices","Household consumption on the economic territory, domestic concept (COICOP total)",net-tourism cross-check (Section 5)
+travel_credit,bop_its6_det,currency=MIO_EUR&bop_item=SD&stk_flow=CRE&partner=WRL_REST,PT;ES;FR;IT;DE;EL;HR;CY;MT;AT,EUR million,"Balance of payments, travel (SD), credit: spending of non-residents in the country",X (net tourism)
+travel_debit,bop_its6_det,currency=MIO_EUR&bop_item=SD&stk_flow=DEB&partner=WRL_REST,PT;ES;FR;IT;DE;EL;HR;CY;MT;AT,EUR million,"Balance of payments, travel (SD), debit: spending of residents abroad",D (net tourism)
